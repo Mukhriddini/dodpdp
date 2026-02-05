@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поиск пользователей GitHub</title>
+  <link rel="preconnect" href="https://avatars.githubusercontent.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="container">
+    <h1>Поиск пользователей GitHub</h1>
+  </header>
+  <main class="container">
+    <section class="search">
+      <form id="search-form" autocomplete="off">
+        <label for="username">Имя пользователя</label>
+        <div class="controls">
+          <input id="username" name="username" type="text" placeholder="например, torvalds" required>
+          <button id="search-btn" type="submit">Поиск</button>
+        </div>
+        <div id="error" class="error" aria-live="polite"></div>
+      </form>
+      <div class="history">
+        <h2>История поиска</h2>
+        <ul id="history-list"></ul>
+      </div>
+      <div id="loading" class="loading" hidden>
+        <div class="spinner"></div>
+        <span>Загрузка...</span>
+      </div>
+    </section>
+    <section id="result" class="result"></section>
+  </main>
+  <script src="script.js" defer></script>
+  </body>
+</html>
